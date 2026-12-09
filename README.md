@@ -117,15 +117,15 @@ subpath without changes.
 `css/app.css` is committed, so none of these platforms need a build step — but run `npm run build`
 before you push, or you will deploy a stale stylesheet.
 
-**GitHub Pages**
+**GitHub Pages** — already set up on this repository: Settings → Pages → Source is
+*Deploy from a branch*, `main` / `/ (root)`, serving <https://beesurangk.github.io/bee-portfolio/>.
+Pushing to `main` rebuilds it within a few minutes.
 
 ```bash
 npm run build
 git commit -am "build: stylesheet"
-git push -u origin main
+git push
 ```
-
-Then Settings → Pages → Source: *Deploy from a branch* → `main` / `/ (root)`.
 
 **Netlify** — connect the repo; leave the build command empty and set the publish directory to `.`
 
@@ -146,18 +146,20 @@ only absolute references to the site's own domain; everything else is relative.
 | Case study | `<section class="case" id="case-view">` in `index.html` |
 | Card photo on the pass | `CARD_SRC` in `js/lanyard.js` |
 
-## Before you publish this repo
+## Placeholder content still on the live page
 
-The page still carries placeholder content from the original template. Replace it or remove it:
+The site is already public, and it still carries placeholder copy from the original template.
+Replace it or remove it:
 
 - The **About** stat tile `6+ models running in production`
+- The two **About body paragraphs**, which are the template's text, not a description of real work
 - The second and third **work cards** (`#eval-harness` and the classifier card) and their figures
 - The **Resume** button, which currently fires a toast instead of linking to a PDF
 - The **Contact me** button, which copies `your.email@example.com`
 - The **hero headline and lede**, which describe shipping ML since 2021
 
-Everything in the DITCON9 case study, the About paragraphs' claims about the thesis, and the timeline
-is real and traceable to the paper.
+What *is* real and traceable to the DITCON9 paper: the whole case study, the three About stat tiles
+(`0.92`, `6 / 6`, `1,765`), and every entry in the journey timeline. Do not invent numbers in those.
 
 ## Licence
 
