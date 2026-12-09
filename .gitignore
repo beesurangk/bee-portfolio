@@ -1,0 +1,26 @@
+# Unedited source photos — large, and not needed to build or serve the site.
+# The optimised versions that the page actually loads live in assets/images/.
+assets/originals/
+
+# Secrets. This site needs none; the rule is here so none ever get committed.
+.env
+.env.*
+*.pem
+*.key
+
+# macOS
+.DS_Store
+.AppleDouble
+._*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Tooling / build output (none today, but keep the repo clean if that changes)
+node_modules/
+dist/
+build/
+.cache/
+*.log

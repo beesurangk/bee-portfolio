@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<title>Bee — AI Engineer</title>
+<meta name="description" content="Surangkana "Bee" Takanta — AI engineer in Chiang Mai. M.Sc. Computer Science, Chiang Mai University. Retrieval-augmented generation, hybrid chunking, and the evaluation that proves it works.">
+<meta name="author" content="Surangkana Takanta">
+<meta name="theme-color" content="#F7F6F2">
+<link rel="canonical" href="https://beesurangk.github.io/bee-portfolio/">
+
+<!-- Open Graph / Twitter. Update the four absolute URLs below if you deploy elsewhere. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bee — AI Engineer">
+<meta property="og:title" content="Bee — AI Engineer">
+<meta property="og:description" content="Surangkana "Bee" Takanta — AI engineer in Chiang Mai. M.Sc. Computer Science, Chiang Mai University. Retrieval-augmented generation, hybrid chunking, and the evaluation that proves it works.">
+<meta property="og:url" content="https://beesurangk.github.io/bee-portfolio/">
+<meta property="og:image" content="https://beesurangk.github.io/bee-portfolio/assets/images/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Bee presenting a paper on stage at DITCON9">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Bee — AI Engineer">
+<meta name="twitter:description" content="Surangkana "Bee" Takanta — AI engineer in Chiang Mai. M.Sc. Computer Science, Chiang Mai University. Retrieval-augmented generation, hybrid chunking, and the evaluation that proves it works.">
+<meta name="twitter:image" content="https://beesurangk.github.io/bee-portfolio/assets/images/og-cover.jpg">
+
+<link rel="icon" href="assets/images/folder-mark.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/images/folder-mark.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Courier+Prime:wght@400;700&family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="css/app.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Surangkana Takanta",
+  "alternateName": "Bee",
+  "jobTitle": "AI Engineer",
+  "url": "https://beesurangk.github.io/bee-portfolio/",
+  "address": { "@type": "PostalAddress", "addressLocality": "Chiang Mai", "addressCountry": "TH" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Chiang Mai University" },
+  "knowsAbout": ["Retrieval-augmented generation", "Information retrieval", "Machine learning", "Data engineering"],
+  "sameAs": [
+    "https://github.com/beesurangk",
+    "https://www.linkedin.com/in/surangkana-takanta-01b03b111/"
+  ]
+}
+</script>
+</head>
+<body>
+<main class="hero">
+  <canvas id="stage" aria-label="Interactive lanyard pass for Bee. Drag to swing it, click to flip it." role="img" tabindex="0"></canvas>
+  <div class="overlay">
+    <header class="top">
+      <button class="mark" id="home" aria-label="Bee, back to home" title="Home">
+        <img src="assets/images/folder-mark.png" alt="" width="192" height="162" decoding="async">
+      </button>
+    </header>
+    <div class="copy-wrap">
+      <section class="copy">
+        <h1>
+          <span class="sr">I take models out of the notebook and keep them accurate in production.</span>
+          <span aria-hidden="true">I take models out of the notebook and keep them <span class="nb"><span class="rot-wrap"><span class="ghost">accurate</span><span class="live"><span id="rot">accurate</span><span class="caret idle" id="caret"></span></span></span></span></span>
+        </h1>
+        <p class="lede">Every minute spent on repetitive tasks is an opportunity cost of what AI could have done.</p>
+        <div class="actions">
+          <a class="btn pill" href="#work">View work</a>
+          <a class="btn" href="#about">About me</a>
+        </div>
+        <span class="hint"><i></i>Drag the pass · Click to flip</span>
+      </section>
+    </div>
+    <footer class="foot">
+      <span class="loc">Computer Science</span>
+      <span class="clock" id="clock"><span class="city">Thailand</span> --:--</span>
+    </footer>
+  </div>
+</main>
+
+<div class="quick" id="quick">
+  <a class="q-in" id="q-github" href="https://github.com/beesurangk" target="_blank" rel="noopener" aria-label="Bee on GitHub" title="GitHub">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.48 2 2 6.58 2 12.25c0 4.53 2.87 8.37 6.84 9.73.5.1.68-.22.68-.49 0-.24-.01-1.05-.01-1.9-2.78.62-3.37-1.21-3.37-1.21-.46-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.62.07-.62 1 .07 1.53 1.06 1.53 1.06.89 1.57 2.34 1.12 2.91.85.09-.66.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05a9.3 9.3 0 0 1 5 0c1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.94-2.34 4.8-4.57 5.06.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.6.69.49A10.14 10.14 0 0 0 22 12.25C22 6.58 17.52 2 12 2Z"/></svg>
+  </a>
+  <a class="q-in" id="q-linkedin" href="https://www.linkedin.com/in/surangkana-takanta-01b03b111/" target="_blank" rel="noopener" aria-label="Bee on LinkedIn" title="LinkedIn">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.06c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.77 2.5 4.77 5.76v5.69h-4v-5.04c0-1.2-.02-2.75-1.73-2.75-1.74 0-2 1.31-2 2.66v5.13h-4v-11Z"/></svg>
+  </a>
+  <a class="q-cv" id="q-resume" href="#about" aria-label="Resume">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>
+    <span class="q-label">Resume</span>
+  </a>
+  <span class="q-toast" id="q-toast" role="status" hidden></span>
+</div>
+
+<nav class="nav" id="nav" aria-label="Main">
+  <span class="nav-hi" aria-hidden="true"></span>
+  <a href="#" data-page="home" aria-current="page">Home</a>
+  <a href="#work" data-page="work">Work</a>
+  <a href="#about" data-page="about">About</a>
+</nav>
+
+<section class="work-wip" id="work-view" hidden aria-labelledby="work-title">
+  <header class="about-top" id="work-top"></header>
+  <div class="wip">
+    <p class="eyebrow">Work</p>
+    <h2 id="work-title">Things I've <em>shipped</em> <img class="h2-sticker" src="assets/images/cat-sip.png" alt="" width="260" height="320" decoding="async"></h2>
+    <div class="work-list">
+      <a class="work-card" href="#hybrid-chunking">
+        <div class="viz">
+          <b>0.92</b>
+          <span>Recall@10, best of five chunkers</span>
+        </div>
+        <div>
+          <span class="k">RAG · Published at DITCON9</span>
+          <h3>Hybrid Chunking Technique for Retrieval-augmented Generation on the Annual Information Disclosure Report (Form 56-1 One Report)</h3>
+        </div>
+      </a>
+      <a class="work-card" href="#eval-harness">
+        <div class="viz olive">
+          <b>12 pts</b>
+          <span>regression caught in CI</span>
+        </div>
+        <div>
+          <span class="k">Evaluation · CI</span>
+          <h3>I built the eval harness that stopped a bad prompt from shipping</h3>
+        </div>
+      </a>
+      <a class="work-card soonish" href="#work">
+        <div class="viz">
+          <b>0.96</b>
+          <span>macro F1, 23 ms on CPU</span>
+        </div>
+        <div>
+          <span class="k">Fine-tuning · Edge</span>
+          <h3>I replaced three rule engines with one Thai–English classifier</h3>
+        </div>
+      </a>
+    </div>
+    <p class="wip-label"><i></i>More in progress</p>
+    <div class="actions">
+      <a class="btn pill" href="#about">About me</a>
+      <a class="btn" href="#">Back home</a>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about-view" hidden aria-labelledby="about-title">
+  <header class="about-top" id="about-top"></header>
+  <div class="about-intro">
+    <div>
+      <p class="eyebrow">About</p>
+      <h2 id="about-title">I'm Bee, still learning about <em>AI</em>.</h2>
+      <div class="about-body">
+        <p>I started in data engineering — pipelines, warehouses, the unglamorous part — and moved into machine learning because I kept wanting to be the one who shipped the model, not the one who reported on it.</p>
+        <p>Today I build LLM-backed features end to end: labelling and retrieval, serving and latency, and the eval suite that keeps it honest after launch. 6+ models in production so far.</p>
+        <p class="vow"><span>If you need someone who'll ship it and then keep it honest, let's talk.</span></p>
+      </div>
+      <div class="actions">
+        <a class="btn pill" href="#work">See my work</a>
+        <a class="btn" id="contact-btn" href="#about">Contact me</a>
+      </div>
+    </div>
+    <figure class="pola">
+      <div class="pola-swing">
+        <svg class="pola-clip" viewBox="0 0 440 712" aria-hidden="true">
+          <defs>
+            <linearGradient id="chromeBody" x1=".25" y1="0" x2=".75" y2="1">
+              <stop offset="0" stop-color="#FDFEFF"/>
+              <stop offset=".2" stop-color="#E4E8ED"/>
+              <stop offset=".44" stop-color="#AAB2BB"/>
+              <stop offset=".54" stop-color="#8B939C"/>
+              <stop offset=".66" stop-color="#CCD2D9"/>
+              <stop offset=".86" stop-color="#F4F6F9"/>
+              <stop offset="1" stop-color="#C8CFD7"/>
+            </linearGradient>
+            <linearGradient id="chromeEar" x1=".3" y1="0" x2=".7" y2="1">
+              <stop offset="0" stop-color="#F8FAFC"/>
+              <stop offset=".5" stop-color="#C3CAD2"/>
+              <stop offset="1" stop-color="#99A1AA"/>
+            </linearGradient>
+            <linearGradient id="chromePaw" x1=".3" y1="0" x2=".7" y2="1">
+              <stop offset="0" stop-color="#FAFCFD"/>
+              <stop offset=".55" stop-color="#CBD1D8"/>
+              <stop offset="1" stop-color="#9BA3AC"/>
+            </linearGradient>
+          </defs>
+
+          <!-- wire clip, drawn as three stacked strokes so it reads as a round metal rod -->
+          <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <g stroke="#848C95" stroke-width="25">
+              <path d="M174 330 L174 600 Q174 660 231 660 Q288 660 288 600 L288 336"/>
+              <path d="M231 424 L231 560 Q231 598 259 598 Q288 598 288 560"/>
+            </g>
+            <g stroke="#DFE4EA" stroke-width="15">
+              <path d="M174 330 L174 600 Q174 660 231 660 Q288 660 288 600 L288 336"/>
+              <path d="M231 424 L231 560 Q231 598 259 598 Q288 598 288 560"/>
+            </g>
+            <g stroke="#FBFCFE" stroke-width="5" opacity=".9">
+              <path d="M171 340 L171 598 Q171 652 231 652 Q285 652 285 598 L285 346"/>
+              <path d="M228 430 L228 558 Q228 592 258 592"/>
+            </g>
+          </g>
+
+          <!-- ears, behind the head so the joins disappear -->
+          <path d="M152 58 Q190 76 210 122 Q172 152 128 148 Q116 90 152 58 Z" fill="url(#chromeEar)"/>
+          <path d="M288 58 Q250 76 230 122 Q268 152 312 148 Q324 90 288 58 Z" fill="url(#chromeEar)"/>
+
+          <!-- head -->
+          <ellipse cx="220" cy="218" rx="126" ry="116" fill="url(#chromeBody)"/>
+          <ellipse cx="186" cy="150" rx="58" ry="30" fill="#FFFFFF" opacity=".5"/>
+
+          <!-- paws, over the top of the wire -->
+          <path fill="url(#chromePaw)" d="M142 324 Q142 298 176 298 Q210 298 210 324 L210 336 q-11.3 19 -22.6 0 q-11.3 19 -22.6 0 q-11.3 19 -22.6 0 Z"/>
+          <path fill="url(#chromePaw)" d="M250 324 Q250 298 284 298 Q318 298 318 324 L318 336 q-11.3 19 -22.6 0 q-11.3 19 -22.6 0 q-11.3 19 -22.6 0 Z"/>
+
+          <!-- face -->
+          <ellipse cx="142" cy="252" rx="22" ry="12" fill="#EFA8C2" opacity=".85"/>
+          <ellipse cx="298" cy="252" rx="22" ry="12" fill="#EFA8C2" opacity=".85"/>
+          <ellipse cx="182" cy="226" rx="17" ry="19" fill="#15181C"/>
+          <ellipse cx="258" cy="226" rx="17" ry="19" fill="#15181C"/>
+          <circle cx="176" cy="218" r="6" fill="#FFFFFF" opacity=".92"/>
+          <circle cx="252" cy="218" r="6" fill="#FFFFFF" opacity=".92"/>
+          <path d="M204 244 q8 15 16 0 q8 15 16 0" fill="none" stroke="#15181C" stroke-width="6" stroke-linecap="round"/>
+        </svg>
+        <div class="pola-card">
+          <img class="pola-photo" src="assets/images/pola-photo.jpg" alt="Bee at a cafe table with an iced drink and a slice of cake" width="883" height="900">
+          <figcaption>Run to the happy world 🎀</figcaption>
+        </div>
+      </div>
+    </figure>
+  </div>
+
+  <div class="grid grid-cols-2 gap-3 mt-2">
+    <div class="bg-tile rounded-[20px] grid content-start shadow-[0_1px_0_rgba(18,18,18,0.04)] pt-[22px] px-5 pb-5 gap-1.5"><b class="font-[Arial,_Helvetica,_sans-serif] text-[clamp(32px,3.4vw,44px)] tracking-[-0.03em] leading-none text-word tabular-nums">6+</b><span class="text-[13px] leading-[1.4] text-muted">models running in production</span></div>
+    <div class="bg-tile rounded-[20px] grid content-start shadow-[0_1px_0_rgba(18,18,18,0.04)] pt-[22px] px-5 pb-5 gap-1.5"><b class="font-[Arial,_Helvetica,_sans-serif] text-[clamp(32px,3.4vw,44px)] tracking-[-0.03em] leading-none text-word tabular-nums">0.92</b><span class="text-[13px] leading-[1.4] text-muted">Recall@10, best of five chunking methods</span></div>
+    <div class="bg-tile rounded-[20px] grid content-start shadow-[0_1px_0_rgba(18,18,18,0.04)] pt-[22px] px-5 pb-5 gap-1.5"><b class="font-[Arial,_Helvetica,_sans-serif] text-[clamp(32px,3.4vw,44px)] tracking-[-0.03em] leading-none text-word tabular-nums">6 / 6</b><span class="text-[13px] leading-[1.4] text-muted">metrics won against four baselines</span></div>
+    <div class="bg-tile rounded-[20px] grid content-start shadow-[0_1px_0_rgba(18,18,18,0.04)] pt-[22px] px-5 pb-5 gap-1.5"><b class="font-[Arial,_Helvetica,_sans-serif] text-[clamp(32px,3.4vw,44px)] tracking-[-0.03em] leading-none text-word tabular-nums">1,765</b><span class="text-[13px] leading-[1.4] text-muted">pages of Thai financial filings indexed</span></div>
+  </div>
+
+  <section class="journey" aria-labelledby="journey-title">
+    <h2 id="journey-title">My journey</h2>
+    <p class="lede-sm">2021 → today</p>
+    <ol class="tl" id="tl" role="list">
+      <div class="tl-line" aria-hidden="true"></div>
+      <div class="tl-fill" id="tl-fill" aria-hidden="true"></div>
+      <li class="tl-item"><span class="tl-year">2021</span>
+        <article class="tl-card"><h3>Data Rockie bootcamp</h3><div class="tl-meta">Data science · Where it started</div>
+          <p>I got into data through the data science bootcamp run by Data Rockie. First time I wrote code against real messy data instead of a tidy example, and it is the reason everything after this happened.</p>
+          <a class="tl-metric" href="https://www.facebook.com/datarockie/" target="_blank" rel="noopener">Data Rockie →</a></article></li>
+      <li class="tl-item"><span class="tl-year">2024</span>
+        <article class="tl-card"><h3>M.Sc. Computer Science</h3><div class="tl-meta">Chiang Mai University</div>
+          <p>Started my master's at Chiang Mai University — networks, cloud, AI and algorithms. The RAG work I presented at DITCON9 came out of this.</p>
+          <a class="tl-metric" href="https://www.facebook.com/compscicmu" target="_blank" rel="noopener">CS CMU →</a></article></li>
+      <li class="tl-item"><span class="tl-year">2025<small>Q1–2</small></span>
+        <article class="tl-card"><h3>Building, and finding the thesis</h3><div class="tl-meta">Deep learning · Data engineering · RAG</div>
+          <p>Deep learning projects on Kaggle, a data engineering project of my own, and the reading that turned into a thesis topic: retrieval-augmented generation.</p>
+          <p>Working with DL and ML is what taught me that the data going in matters more than almost anything else — a model is only worth as much as what you train it on.</p></article></li>
+      <li class="tl-item"><span class="tl-year">2025<small>Q3–4</small></span>
+        <article class="tl-card"><h3>A RAG chatbot people could actually message</h3><div class="tl-meta">Flask · Pinecone · sentence-transformers · LINE</div>
+          <p>A Flask service behind gunicorn, wired to the LINE Messaging API so questions arrive from the app people already have open. Incoming text is embedded with sentence-transformers, matched against a Pinecone index over gRPC, and the retrieved passages go to an LLM API over HTTP to be turned into the reply.</p>
+          <p>Most of the work was not the model. It was webhook signatures and reply tokens, timeouts and retries on the API calls, cold starts, and keeping the index in step with the source documents.</p></article></li>
+      <li class="tl-item"><span class="tl-year">2026</span>
+        <article class="tl-card"><h3>Graduated, and presented at DITCON9</h3><div class="tl-meta">M.Sc. done · Open to AI engineer roles</div>
+          <p>Finished my master's with the thesis "Hybrid Chunking Technique for Retrieval-augmented Generation on the Annual Information Disclosure Report (Form 56-1 One Report)", and presented it at DITCON9. Working on it is also how I got into the Typhoon models — the OCR and the LLM both did more with Thai documents than I expected.</p>
+          <p>Now I want to work close to the people who use the thing, on a team that treats evaluation as part of shipping rather than a nice-to-have.</p>
+          <a class="tl-metric" href="#hybrid-chunking">Find out more →</a></article></li>
+      <li class="tl-item"><span class="tl-year">Now</span>
+        <article class="tl-card"><h3>Looking for a team to build with</h3><div class="tl-meta">AI agents in the SDLC</div>
+          <p>I am looking for a role where what I have learned counts for more than it does on my own — for a team, and for the people its work reaches.</p>
+          <p>Right now I am studying AI agents across the software development life cycle: how to give an agent the right context, tools and checks so the work it produces holds up, and where a human still has to be the one deciding.</p></article></li>
+    </ol>
+  </section>
+</section>
+
+<section class="case" id="case-view" hidden aria-labelledby="case-title">
+  <header class="case-top" id="case-top">
+    <a class="case-back" href="#work">← Back to work</a>
+  </header>
+
+  <div class="case-hero">
+    <p class="eyebrow">Case study 01</p>
+    <p class="case-client"><i>CMU</i>Chiang Mai University · DITCON9</p>
+    <h1 id="case-title"><em>Hybrid Chunking Technique</em> for Retrieval-augmented Generation on the Annual Information Disclosure Report (Form 56-1 One Report)</h1>
+    <ul class="list-none p-0 m-0 mt-6 flex flex-wrap gap-2">
+      <li class="font-mono text-[11px] font-bold tracking-[0.1em] uppercase py-[7px] px-3 rounded-full border-[1.5px] border-line bg-columbia border-columbia">Published</li>
+      <li class="font-mono text-[11px] font-bold tracking-[0.1em] uppercase py-[7px] px-3 rounded-full border-[1.5px] border-line">RAG</li>
+      <li class="font-mono text-[11px] font-bold tracking-[0.1em] uppercase py-[7px] px-3 rounded-full border-[1.5px] border-line">Thai NLP</li>
+      <li class="font-mono text-[11px] font-bold tracking-[0.1em] uppercase py-[7px] px-3 rounded-full border-[1.5px] border-line">Chunking</li>
+      <li class="font-mono text-[11px] font-bold tracking-[0.1em] uppercase py-[7px] px-3 rounded-full border-[1.5px] border-line">Evaluation</li>
+    </ul>
+
+    <div class="case-tldr">
+      <div>
+        <p class="case-lead">Form 56-1 One Report is the annual disclosure every Thai listed company files: narrative, dense financial tables and single-line facts in one document. <b>I built a hybrid chunker that scored highest of five methods on all six metrics</b> — Recall@10 0.92, F1 0.84 — and the model never changed.</p>
+      </div>
+      <div>
+        <dl class="grid [grid-template-columns:repeat(auto-fit,minmax(170px,1fr))] gap-x-7 gap-y-5 m-0 py-6 px-[26px] bg-tile rounded-[20px] shadow-[0_1px_0_rgba(18,18,18,0.04)]">
+          <div><dt class="font-mono text-[11px] tracking-[0.12em] uppercase text-muted">Role</dt><dd class="m-0 mt-[5px] text-[15px] leading-[1.45] [overflow-wrap:anywhere] hyphens-auto">First author — built the pipeline, ran the evaluation</dd></div>
+          <div><dt class="font-mono text-[11px] tracking-[0.12em] uppercase text-muted">Venue</dt><dd class="m-0 mt-[5px] text-[15px] leading-[1.45] [overflow-wrap:anywhere] hyphens-auto">9th DITCON 2026, Faculty of Science, Chiang Mai University</dd></div>
+          <div><dt class="font-mono text-[11px] tracking-[0.12em] uppercase text-muted">Co-authors</dt><dd class="m-0 mt-[5px] text-[15px] leading-[1.45] [overflow-wrap:anywhere] hyphens-auto">Dussadee Praserttitipong, Wijak Srisujjalertwaja</dd></div>
+          <div><dt class="font-mono text-[11px] tracking-[0.12em] uppercase text-muted">Stack</dt><dd class="m-0 mt-[5px] text-[15px] leading-[1.45] [overflow-wrap:anywhere] hyphens-auto">Typhoon OCR, BAAI/bge-m3, ChromaDB, BM25, Typhoon v2.5</dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <div class="grid gap-4 grid-cols-1 md:grid-cols-2 mt-[34px]">
+      <figure class="m-0">
+        <img class="block w-full h-auto aspect-[3/2] object-cover rounded-[14px] border border-line" src="assets/images/ditcon-talk.jpg" alt="Presenting the paper on stage at DITCON9" width="1000" height="666" decoding="async" loading="lazy">
+        <figcaption class="font-mono text-[12px] tracking-[.04em] uppercase text-muted pt-2.5">Presenting at DITCON9</figcaption>
+      </figure>
+      <figure class="m-0">
+        <img class="block w-full h-auto aspect-[3/2] object-cover rounded-[14px] border border-line" src="assets/images/ditcon-slide.jpg" alt="Title slide of the paper on screen at the conference" width="1000" height="666" decoding="async" loading="lazy">
+        <figcaption class="font-mono text-[12px] tracking-[.04em] uppercase text-muted pt-2.5">Title slide · 9th DITCON 2026</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <nav class="case-toc" id="case-toc" aria-label="Sections">
+    <button type="button" data-to="cs-problem" class="on">The problem</button>
+    <button type="button" data-to="cs-approach">What I did</button>
+    <button type="button" data-to="cs-result">The result</button>
+    <button type="button" data-to="cs-learned">What I'd do differently</button>
+  </nav>
+
+  <section class="cs" id="cs-problem">
+    <p class="k">01 — The problem</p>
+    <h2>Fixed-length chunking cuts a financial table straight through the middle of a row</h2>
+    <div class="grid gap-4 mt-[22px] max-w-[78ch] [&_strong]:text-ink [&_p]:m-0 [&_p]:text-[17px] [&_p]:leading-[1.65] [&_p]:text-muted">
+      <p>Form 56-1 One Report is what a Thai listed company files once a year. Investors read it to decide, analysts read it to compare, and the regulator reads it to supervise — so being able to ask it questions is worth something.</p>
+      <p>Three things make it hard for retrieval. The structure is schema-driven, so meaning depends on which numbered section a line sits under. The data is mixed: narrative paragraphs, multi-page tables with header rows and captions, and one-line facts like a registered capital figure. And it is long — <strong>1,765 pages in the corpus I worked with</strong>.</p>
+      <p>Chunk that by character count and a table row loses its header, a figure loses the section it belongs to, and the retriever hands the model text that no longer means what it meant on the page.</p>
+    </div>
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-3 mt-7">
+      <div class="bg-tile rounded-[20px] grid content-start shadow-[0_1px_0_rgba(18,18,18,0.04)] pt-[22px] px-5 pb-5 gap-1.5"><b class="font-[Arial,_Helvetica,_sans-serif] text-[clamp(32px,3.4vw,44px)] tracking-[-0.03em] leading-none text-word tabular-nums">1,765</b><span class="text-[13px] leading-[1.4] text-muted">pages in the corpus</span></div>
+      <div class="bg-tile rounded-[20px] grid content-start shadow-[0_1px_0_rgba(18,18,18,0.04)] pt-[22px] px-5 pb-5 gap-1.5"><b class="font-[Arial,_Helvetica,_sans-serif] text-[clamp(32px,3.4vw,44px)] tracking-[-0.03em] leading-none text-word tabular-nums">3</b><span class="text-[13px] leading-[1.4] text-muted">content types in one document</span></div>
+      <div class="bg-tile rounded-[20px] grid content-start shadow-[0_1px_0_rgba(18,18,18,0.04)] pt-[22px] px-5 pb-5 gap-1.5"><b class="font-[Arial,_Helvetica,_sans-serif] text-[clamp(32px,3.4vw,44px)] tracking-[-0.03em] leading-none text-word tabular-nums">5</b><span class="text-[13px] leading-[1.4] text-muted">chunking methods compared</span></div>
+    </div>
+  </section>
+
+  <section class="cs" id="cs-approach">
+    <p class="k">02 — What I did</p>
+    <h2>One chunker that treats tables, facts and prose as three different problems</h2>
+    <div class="grid gap-4 mt-[22px] max-w-[78ch] [&_strong]:text-ink [&_p]:m-0 [&_p]:text-[17px] [&_p]:leading-[1.65] [&_p]:text-muted">
+      <p>I held the rest of the pipeline fixed — same OCR, same embeddings, same vector store, same LLM, same top-k — so that any difference in the scores came from chunking and nothing else. Four published strategies were the baseline: fixed, sliding-window, table-aware and schema-aware. The fifth was mine.</p>
+    </div>
+    <ol class="list-none p-0 m-0 mt-8 grid grid-cols-1 lg:grid-cols-2 gap-3 [&>li]:grid [&>li]:[grid-template-columns:auto_minmax(0,1fr)] [&>li]:gap-4 [&>li]:bg-tile [&>li]:rounded-[20px] [&>li]:p-[22px] [&>li]:shadow-[0_1px_0_rgba(18,18,18,0.04)] [&_p]:m-0 [&_p]:mt-2 [&_p]:text-[15px] [&_p]:leading-[1.55] [&_p]:text-muted">
+      <li><span class="font-[Arial,_Helvetica,_sans-serif] font-bold text-[28px] tracking-[-0.03em] leading-none text-word">01</span><div><h3>Type every block before splitting anything</h3><p>Typhoon OCR turns the PDFs into typed content blocks — <code>HEADING</code>, <code>TABLE</code>, <code>FACT_LINE</code>, <code>NARRATIVE</code>. The current 56-1 section heading is carried forward as state, so every chunk downstream knows where it came from.</p></div></li>
+      <li><span class="font-[Arial,_Helvetica,_sans-serif] font-bold text-[28px] tracking-[-0.03em] leading-none text-word">02</span><div><h3>Table-aware: one chunk per row</h3><p>A table becomes one chunk per row, each composed with the section heading, the caption and the header rows. A row keeps the labels that tell you what its numbers are.</p></div></li>
+      <li><span class="font-[Arial,_Helvetica,_sans-serif] font-bold text-[28px] tracking-[-0.03em] leading-none text-word">03</span><div><h3>Fact-line extraction: never split a one-liner</h3><p>Single-line facts are emitted whole, joined to their heading. These are exactly the short, high-value answers that a length-based splitter tends to cut in half or bury in a larger block.</p></div></li>
+      <li><span class="font-[Arial,_Helvetica,_sans-serif] font-bold text-[28px] tracking-[-0.03em] leading-none text-word">04</span><div><h3>Sentence-aware with overlap for prose</h3><p>Narrative is split by a rule-based regex into sentences, then packed up to <code>L_max</code> with an overlap <code>O</code> carried into the next buffer, so a clause and its conditions stay on the same side of a boundary.</p></div></li>
+      <li><span class="font-[Arial,_Helvetica,_sans-serif] font-bold text-[28px] tracking-[-0.03em] leading-none text-word">05</span><div><h3>Retrieve and answer</h3><p>Chunks are embedded with BAAI/bge-m3 into ChromaDB. A query is scored by cosine similarity and BM25 together, the top 10 go to Typhoon v2.5, and that answer is what gets judged.</p></div></li>
+    </ol>
+    <div class="case-quote">
+      <p class="k">The idea the whole paper rests on</p>
+      <p>A good chunk is one the retriever can find <span class="hl">and</span> the LLM can answer from. Optimise for only one of those and the other quietly gets worse.</p>
+      <cite>Evaluation section, DITCON9 paper</cite>
+    </div>
+  </section>
+
+  <section class="cs" id="cs-result">
+    <p class="k">03 — The result</p>
+    <h2>Highest of the five methods on every metric, from retrieval through to the answer</h2>
+    <div class="mt-7 grid gap-[14px] max-w-[680px]">
+      <div class="grid [grid-template-columns:110px_minmax(0,1fr)_64px] lg:[grid-template-columns:150px_minmax(0,1fr)_80px] items-center gap-2.5 lg:gap-[14px] text-[13px] lg:text-[14px]"><span>Recall@10</span><div class="h-3 rounded-full bg-[rgba(57,48,39,0.08)] overflow-hidden"><i class="block h-full w-[var(--w)] rounded-full bg-pink-mid" style="--w:92%"></i></div><b class="font-mono text-[13px] text-right">0.92</b></div>
+      <div class="grid [grid-template-columns:110px_minmax(0,1fr)_64px] lg:[grid-template-columns:150px_minmax(0,1fr)_80px] items-center gap-2.5 lg:gap-[14px] text-[13px] lg:text-[14px]"><span>F1</span><div class="h-3 rounded-full bg-[rgba(57,48,39,0.08)] overflow-hidden"><i class="block h-full w-[var(--w)] rounded-full bg-pink-mid" style="--w:84%"></i></div><b class="font-mono text-[13px] text-right">0.84</b></div>
+      <div class="grid [grid-template-columns:110px_minmax(0,1fr)_64px] lg:[grid-template-columns:150px_minmax(0,1fr)_80px] items-center gap-2.5 lg:gap-[14px] text-[13px] lg:text-[14px]"><span>ROUGE-L</span><div class="h-3 rounded-full bg-[rgba(57,48,39,0.08)] overflow-hidden"><i class="block h-full w-[var(--w)] rounded-full bg-pink-mid" style="--w:84%"></i></div><b class="font-mono text-[13px] text-right">0.84</b></div>
+      <div class="grid [grid-template-columns:110px_minmax(0,1fr)_64px] lg:[grid-template-columns:150px_minmax(0,1fr)_80px] items-center gap-2.5 lg:gap-[14px] text-[13px] lg:text-[14px]"><span>Exact Match</span><div class="h-3 rounded-full bg-[rgba(57,48,39,0.08)] overflow-hidden"><i class="block h-full w-[var(--w)] rounded-full bg-pink-mid" style="--w:79%"></i></div><b class="font-mono text-[13px] text-right">0.79</b></div>
+      <div class="grid [grid-template-columns:110px_minmax(0,1fr)_64px] lg:[grid-template-columns:150px_minmax(0,1fr)_80px] items-center gap-2.5 lg:gap-[14px] text-[13px] lg:text-[14px]"><span>nDCG@10</span><div class="h-3 rounded-full bg-[rgba(57,48,39,0.08)] overflow-hidden"><i class="block h-full w-[var(--w)] rounded-full bg-pink-mid" style="--w:71%"></i></div><b class="font-mono text-[13px] text-right">0.71</b></div>
+      <div class="grid [grid-template-columns:110px_minmax(0,1fr)_64px] lg:[grid-template-columns:150px_minmax(0,1fr)_80px] items-center gap-2.5 lg:gap-[14px] text-[13px] lg:text-[14px]"><span>BLEU</span><div class="h-3 rounded-full bg-[rgba(57,48,39,0.08)] overflow-hidden"><i class="block h-full w-[var(--w)] rounded-full bg-pink-mid" style="--w:60%"></i></div><b class="font-mono text-[13px] text-right">0.60</b></div>
+    </div>
+    <div class="grid gap-4 mt-[22px] max-w-[78ch] [&_strong]:text-ink [&_p]:m-0 [&_p]:text-[17px] [&_p]:leading-[1.65] [&_p]:text-muted">
+      <p>Three families of metric, because a chunker can flatter one and fail the others. Retrieval is Recall@10 and nDCG@10. Question answering is Exact Match and F1. Summarisation is ROUGE-L and BLEU. Hybrid chunking came first on all six, against fixed, sliding-window, table-aware and schema-aware baselines.</p>
+      <p>The gap is widest where the document is most structured: Recall@10 is where row-level table chunks and whole fact lines pay off most.</p>
+    </div>
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mt-7">
+      <div class="bg-tile rounded-[20px] grid content-start shadow-[0_1px_0_rgba(18,18,18,0.04)] pt-[22px] px-5 pb-5 gap-1.5"><b class="font-[Arial,_Helvetica,_sans-serif] text-[clamp(32px,3.4vw,44px)] tracking-[-0.03em] leading-none text-word tabular-nums">0.92</b><span class="text-[13px] leading-[1.4] text-muted">Recall@10</span></div>
+      <div class="bg-tile rounded-[20px] grid content-start shadow-[0_1px_0_rgba(18,18,18,0.04)] pt-[22px] px-5 pb-5 gap-1.5"><b class="font-[Arial,_Helvetica,_sans-serif] text-[clamp(32px,3.4vw,44px)] tracking-[-0.03em] leading-none text-word tabular-nums">0.84</b><span class="text-[13px] leading-[1.4] text-muted">F1, answer quality</span></div>
+      <div class="bg-tile rounded-[20px] grid content-start shadow-[0_1px_0_rgba(18,18,18,0.04)] pt-[22px] px-5 pb-5 gap-1.5"><b class="font-[Arial,_Helvetica,_sans-serif] text-[clamp(32px,3.4vw,44px)] tracking-[-0.03em] leading-none text-word tabular-nums">6 / 6</b><span class="text-[13px] leading-[1.4] text-muted">metrics won</span></div>
+      <div class="bg-tile rounded-[20px] grid content-start shadow-[0_1px_0_rgba(18,18,18,0.04)] pt-[22px] px-5 pb-5 gap-1.5"><b class="font-[Arial,_Helvetica,_sans-serif] text-[clamp(32px,3.4vw,44px)] tracking-[-0.03em] leading-none text-word tabular-nums">0</b><span class="text-[13px] leading-[1.4] text-muted">changes to the model</span></div>
+    </div>
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-3 mt-8">
+      <div class="bg-tile rounded-[20px] grid content-start shadow-[0_1px_0_rgba(18,18,18,0.04)] pt-[22px] px-[22px] pb-6 gap-2.5"><span class="w-[30px] h-[30px] rounded-full bg-columbia text-vandyke grid place-items-center font-mono font-bold text-[13px] mb-1">1</span><h3>Structure beats length</h3><p class="m-0 text-[15px] leading-[1.55] text-muted">Chunking that follows how the document is actually built outperforms every length-based rule on the same pipeline.</p></div>
+      <div class="bg-tile rounded-[20px] grid content-start shadow-[0_1px_0_rgba(18,18,18,0.04)] pt-[22px] px-[22px] pb-6 gap-2.5"><span class="w-[30px] h-[30px] rounded-full bg-columbia text-vandyke grid place-items-center font-mono font-bold text-[13px] mb-1">2</span><h3>One method per content type</h3><p class="m-0 text-[15px] leading-[1.55] text-muted">Tables, facts and prose each want a different boundary. A single rule has to be wrong for two of the three.</p></div>
+      <div class="bg-tile rounded-[20px] grid content-start shadow-[0_1px_0_rgba(18,18,18,0.04)] pt-[22px] px-[22px] pb-6 gap-2.5"><span class="w-[30px] h-[30px] rounded-full bg-columbia text-vandyke grid place-items-center font-mono font-bold text-[13px] mb-1">3</span><h3>Measure all three stages</h3><p class="m-0 text-[15px] leading-[1.55] text-muted">Retrieval, answering and summarisation move independently. Reporting one of them hides the trade you just made.</p></div>
+    </div>
+  </section>
+
+  <section class="cs" id="cs-learned">
+    <p class="k">04 — What I'd do differently</p>
+    <h2>Treat the ingestion step as the model, because here it was</h2>
+    <div class="grid gap-4 mt-[22px] max-w-[78ch] [&_strong]:text-ink [&_p]:m-0 [&_p]:text-[17px] [&_p]:leading-[1.65] [&_p]:text-muted">
+      <p>Everything downstream of the chunker was held constant, and the scores still moved across the whole board. That is the finding I carry into other projects: before reaching for a bigger model or a reranker, check what the retriever is actually being handed.</p>
+      <p>What I would change is the evaluation set. It was built for this one report, which makes the result sharp but narrow. Next time I would label questions across several companies' filings from the start, so the claim is about Form 56-1 rather than about one corpus — and I would log OCR failures as a first-class metric, since a block typed wrong by the OCR is a chunk the hybrid rules then route down the wrong branch.</p>
+    </div>
+  </section>
+
+  <div class="mt-[clamp(80px,10vw,128px)] pt-9 px-[clamp(0px,3vw,40px)] pb-0 border-t border-dashed border-line">
+    <p class="k">Next</p>
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-3">
+      <a class="bg-tile rounded-[22px] p-[26px] grid gap-2.5 content-start no-underline text-ink min-h-[170px] shadow-[0_1px_0_rgba(18,18,18,0.04)] [&_h3]:m-0 [&_h3]:font-[Arial,_Helvetica,_sans-serif] [&_h3]:text-[22px] [&_h3]:tracking-[-0.015em] [&_p]:m-0 [&_p]:text-[15px] [&_p]:text-muted [&_p]:leading-[1.5] transition-[transform,box-shadow] duration-200 ease-[ease] hover:-translate-y-0.5 hover:shadow-[0_16px_30px_-18px_rgba(57,48,39,0.35)] motion-reduce:transition-none" href="#work">
+        <h3>More work</h3>
+        <p>The other things I have built, and the ones still in progress.</p>
+        <span class="font-mono text-[12px] font-bold tracking-[0.1em] uppercase mt-1.5">Back to work →</span>
+      </a>
+      <a class="bg-tile rounded-[22px] p-[26px] grid gap-2.5 content-start no-underline text-ink min-h-[170px] shadow-[0_1px_0_rgba(18,18,18,0.04)] [&_h3]:m-0 [&_h3]:font-[Arial,_Helvetica,_sans-serif] [&_h3]:text-[22px] [&_h3]:tracking-[-0.015em] [&_p]:m-0 [&_p]:text-[15px] [&_p]:text-muted [&_p]:leading-[1.5] transition-[transform,box-shadow] duration-200 ease-[ease] hover:-translate-y-0.5 hover:shadow-[0_16px_30px_-18px_rgba(57,48,39,0.35)] motion-reduce:transition-none" href="#about">
+        <h3>About me</h3>
+        <p>Where I've worked, what I'm good at, and what I'm looking for next.</p>
+        <span class="font-mono text-[12px] font-bold tracking-[0.1em] uppercase mt-1.5">About →</span>
+      </a>
+    </div>
+    <div class="actions mt-8">
+      <a class="btn pill" href="#work">Back to work</a>
+      <a class="btn" href="#">Back home</a>
+    </div>
+  </div>
+</section>
+
+<script src="js/main.js" defer></script>
+<script src="js/lanyard.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "bee-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio for Surangkana “Bee” Takanta, AI engineer.",
+  "license": "MIT",
+  "scripts": {
+    "dev": "tailwindcss -i src/input.css -o css/app.css --watch",
+    "build": "tailwindcss -i src/input.css -o css/app.css --minify",
+    "serve": "python3 -m http.server 8000"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
