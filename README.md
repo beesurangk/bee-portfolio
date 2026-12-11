@@ -153,7 +153,7 @@ Replace it or remove it:
 
 - The **About** stat tile `6+ models running in production`
 - The two **About body paragraphs**, which are the template's text, not a description of real work
-- The second and third **work cards** (`#eval-harness` and the classifier card) and their figures
+- The third **work card** (the Thai–English classifier) and its figures
 - The **Resume** button, which currently fires a toast instead of linking to a PDF
 - The **Contact me** button, which copies `your.email@example.com`
 - The **hero headline and lede**, which describe shipping ML since 2021
