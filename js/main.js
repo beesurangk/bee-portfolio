@@ -36,8 +36,9 @@
   var panels = [hero, work, about].map(function (sec) {
     var p = document.createElement('div'); p.className = 'hpanel'; track.appendChild(p); p.appendChild(sec); return p;
   });
-  // the case study lives outside the track and takes over the screen
-  document.body.appendChild(cs);
+  // case studies live outside the track and take over the screen
+  var caseEls = Array.prototype.slice.call(document.querySelectorAll('section.case'));
+  caseEls.forEach(function (el) { document.body.appendChild(el); });
 
   var PAGES = ['', 'work', 'about'];
   var cur = 0;
@@ -61,6 +62,8 @@
   hs.addEventListener('scroll', function () { hs.scrollLeft = 0; hs.scrollTop = 0; });
 
   var CASES = { 'hybrid-chunking': cs };
+  var cafe = document.getElementById('case-view-cafe');
+  if (cafe) CASES['coffee-corner'] = cafe;
   var firstRoute = true;
 
   function route() {
@@ -189,8 +192,9 @@
   addEventListener('resize', function () { place(cur, false); update(); moveHi(nav.querySelector('a[aria-current="page"]')); });
 
   /* ---------- case study: sticky section tabs ---------- */
-  var toc = document.getElementById('case-toc');
-  if (toc) {
+  Array.prototype.slice.call(document.querySelectorAll('.case-toc')).forEach(function (toc) {
+    // the tabs belong to the case study they sit in, so each one tracks its own sections
+    var owner = toc.closest('section.case');
     var btns = Array.prototype.slice.call(toc.querySelectorAll('button'));
     btns.forEach(function (b) {
       b.addEventListener('click', function () {
@@ -199,7 +203,7 @@
       });
     });
     addEventListener('scroll', function () {
-      if (cs.hidden) return;
+      if (!owner || owner.hidden) return;
       var best = btns[0];
       btns.forEach(function (b) {
         var t = document.getElementById(b.dataset.to);
@@ -207,7 +211,7 @@
       });
       btns.forEach(function (b) { b.classList.toggle('on', b === best); });
     }, { passive: true });
-  }
+  });
 
   route();
   update();
